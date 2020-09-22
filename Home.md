@@ -1,5 +1,5 @@
-- [ ] UB 18.04 VM build script
-- [ ] UB 18.04 container build script
+- [x] UB 18.04 VM build script
+- [x] UB 18.04 container build script
 - [ ] UB 18.04 VM build instruction
 - [ ] UB 18.04 container build instruction
 - [ ] UB 20.04 VM build script
